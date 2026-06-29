@@ -2,7 +2,7 @@
  ![](assets/icon.png) 
  
 ## Overview 
-Swish is a Modern C++ 17 HTTP client library for Humans
+Swish is a Modern C++ 17/20 HTTP client library for Humans
 
 Swish is for the most parts, A simple libcurl wrapper which provides, data structures and type safe OOP abstractions to make operating with libcurl much easier and pain free as compared to error-prone manual manipulation of net. sockets.
 

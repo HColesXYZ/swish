@@ -134,8 +134,8 @@ class BasicRequestBuffer {
   using byte_type = ByteType;
   using allocator_type = Allocator;
   using byte_traits = ByteTraits;
-  using pointer = typename allocator_type::pointer;
-  using size_type = typename allocator_type::size_type;
+  using pointer = typename std::allocator_traits<allocator_type>::pointer;
+  using size_type = typename std::allocator_traits<allocator_type>::size_type;
   using string_type = std::basic_string<byte_type, byte_traits, allocator_type>;
 
  private:
